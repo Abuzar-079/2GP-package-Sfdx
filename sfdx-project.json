@@ -4,8 +4,8 @@
       "path": "force-app",
       "default": true,
       "package": "Axolt_Base",
-      "versionName": "AxoltBase2.421.0",
-      "versionNumber": "2.421.0.NEXT",
+      "versionName": "AxoltBase2.422.0",
+      "versionNumber": "2.422.0.NEXT",
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
       "unpackagedMetadata": {
@@ -72,8 +72,8 @@
     {
       "path": "force-app-CPQ",
       "package": "Axolt_CPQ",
-      "versionName": "AxoltCPQ1.82.0",
-      "versionNumber": "1.82.0.NEXT",
+      "versionName": "AxoltCPQ1.83.0",
+      "versionNumber": "1.83.0.NEXT",
       "default": false,
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
@@ -91,8 +91,8 @@
     {
       "path": "force-app-Finance",
       "package": "Axolt_Finance",
-      "versionName": "AxoltFinance1.152.0",
-      "versionNumber": "1.152.0.NEXT",
+      "versionName": "AxoltFinance1.153.0",
+      "versionNumber": "1.153.0.NEXT",
       "default": false,
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
@@ -1458,6 +1458,7 @@
     "Axolt_Finance@1.151.0.1": "04tN1000007jSwzIAE",
     "Axolt_Base@2.421.0-1": "04tN1000007lt6fIAA",
     "Axolt_CPQ@1.82.0-1": "04tN1000007m8s5IAA",
-    "Axolt_Finance@1.152.0-1": "04tN1000007mF5ZIAU"
+    "Axolt_Finance@1.152.0-1": "04tN1000007mF5ZIAU",
+    "Axolt_CPQ@1.83.0-1": "04tN1000007o7K1IAI"
   }
 }
