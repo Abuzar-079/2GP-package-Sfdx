@@ -4,8 +4,8 @@
       "path": "force-app",
       "default": true,
       "package": "Axolt_Base",
-      "versionName": "AxoltBase2.422.0",
-      "versionNumber": "2.422.0.NEXT",
+      "versionName": "AxoltBase2.423.0",
+      "versionNumber": "2.423.0.NEXT",
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
       "unpackagedMetadata": {
@@ -123,7 +123,7 @@
       },
       "dependencies": [
         {
-          "package": "Axolt_Base@2.421.0-1"
+          "package": "Axolt_Base@2.423.0-1"
         }
       ]
     },
@@ -1462,6 +1462,7 @@
     "Axolt_CPQ@1.83.0-1": "04tN1000007o7K1IAI",
     "Axolt_Base@2.422.0-1": "04tN1000007oBKPIA2",
     "Axolt_Manufacturing@1.142.0-1": "04tN1000007oSbNIAU",
-    "Axolt_Logistic@1.164.0-1": "04tN1000007oesfIAA"
+    "Axolt_Logistic@1.164.0-1": "04tN1000007oesfIAA",
+    "Axolt_Base@2.423.0-1": "04tN1000007oxTtIAI"
   }
 }
