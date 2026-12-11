@@ -12,6 +12,7 @@
     "EINSTEINGPTPLATFORM",
     "EINSTEINGENERATIVESERVICES",
     "EINSTEINLLMREQUESTSHOURLY",
+    "MaxApexCodeSize:15",
     "MaxCustomLabels:15"
   ],
   "settings": {
