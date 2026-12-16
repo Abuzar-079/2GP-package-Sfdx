@@ -4,8 +4,8 @@
       "path": "force-app",
       "default": true,
       "package": "Axolt_Base",
-      "versionName": "AxoltBase2.424.0",
-      "versionNumber": "2.424.0.NEXT",
+      "versionName": "AxoltBase2.425.0",
+      "versionNumber": "2.425.0.NEXT",
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
       "unpackagedMetadata": {
@@ -103,7 +103,7 @@
       },
       "dependencies": [
         {
-          "package": "Axolt_Base@2.421.0-1"
+          "package": "Axolt_Base@2.424.0-1"
         }
       ]
     },
@@ -168,9 +168,9 @@
     {
       "path": "force-app-Scheduler",
       "package": "Axolt_Scheduler",
-      "versionName": "AxoltScheduler 2.17.0",
-      "versionNumber": "2.17.0.NEXT",
-      "ancestorVersion": "HIGHEST",
+      "versionName": "AxoltScheduler 2.18.0",
+      "versionNumber": "2.18.0.NEXT",
+      "ancestorVersion": "",
       "default": false,
       "definitionFile": "config/project-scratch-def.json",
       "packageMetadataAccess": {
@@ -1465,6 +1465,7 @@
     "Axolt_Logistic@1.164.0-1": "04tN1000007oesfIAA",
     "Axolt_Base@2.423.0-1": "04tN1000007oxTtIAI",
     "Axolt_Base@2.424.0-1": "04tN1000007pUMbIAM",
-    "Axolt_HRMS@1.80.0-1": "04tN1000007pWWUIA2"
+    "Axolt_HRMS@1.80.0-1": "04tN1000007pWWUIA2",
+    "Axolt_Scheduler@2.18.0-1": "04tN1000007s39lIAA"
   }
 }
