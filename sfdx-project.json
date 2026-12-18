@@ -4,8 +4,8 @@
       "path": "force-app",
       "default": true,
       "package": "Axolt_Base",
-      "versionName": "AxoltBase2.425.0",
-      "versionNumber": "2.425.0.NEXT",
+      "versionName": "AxoltBase2.426.0",
+      "versionNumber": "2.426.0.NEXT",
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
       "unpackagedMetadata": {
@@ -72,8 +72,8 @@
     {
       "path": "force-app-CPQ",
       "package": "Axolt_CPQ",
-      "versionName": "AxoltCPQ1.83.0",
-      "versionNumber": "1.83.0.NEXT",
+      "versionName": "AxoltCPQ1.84.0",
+      "versionNumber": "1.84.0.NEXT",
       "default": false,
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
@@ -84,7 +84,7 @@
       },
       "dependencies": [
         {
-          "package": "Axolt_Base@2.421.0-1"
+          "package": "Axolt_Base@2.425.0-1"
         }
       ]
     },
@@ -103,7 +103,7 @@
       },
       "dependencies": [
         {
-          "package": "Axolt_Base@2.424.0-1"
+          "package": "Axolt_Base@2.425.0-1"
         }
       ]
     },
@@ -1466,6 +1466,8 @@
     "Axolt_Base@2.423.0-1": "04tN1000007oxTtIAI",
     "Axolt_Base@2.424.0-1": "04tN1000007pUMbIAM",
     "Axolt_HRMS@1.80.0-1": "04tN1000007pWWUIA2",
-    "Axolt_Scheduler@2.18.0-1": "04tN1000007s39lIAA"
+    "Axolt_Scheduler@2.18.0-1": "04tN1000007s39lIAA",
+    "Axolt_Base@2.425.0-1": "04tN1000007sArBIAU",
+    "Axolt_Base@2.426.0-1": "04tN1000007spCnIAI"
   }
 }
