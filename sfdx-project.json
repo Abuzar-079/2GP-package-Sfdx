@@ -4,8 +4,8 @@
       "path": "force-app",
       "default": true,
       "package": "Axolt_Base",
-      "versionName": "AxoltBase2.428.0",
-      "versionNumber": "2.428.0.NEXT",
+      "versionName": "AxoltBase2.429.0",
+      "versionNumber": "2.429.0.NEXT",
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
       "unpackagedMetadata": {
@@ -1473,6 +1473,7 @@
     "Axolt_Scheduler@2.20.0-1": "04tN1000007sqNNIAY",
     "Axolt_Base@2.427.0-1": "04tN1000007swcTIAQ",
     "Axolt_CPQ@1.84.0-1": "04tN1000007taQDIAY",
-    "Axolt_Base@2.428.0-1": "04tN1000007tc2DIAQ"
+    "Axolt_Base@2.428.0-1": "04tN1000007tc2DIAQ",
+    "Axolt_Finance@1.153.0-1": "04tN1000007u5x3IAA"
   }
 }
