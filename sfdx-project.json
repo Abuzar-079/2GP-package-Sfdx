@@ -72,8 +72,8 @@
     {
       "path": "force-app-CPQ",
       "package": "Axolt_CPQ",
-      "versionName": "AxoltCPQ1.86.0",
-      "versionNumber": "1.86.0.NEXT",
+      "versionName": "AxoltCPQ1.87.0",
+      "versionNumber": "1.87.0.NEXT",
       "default": false,
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
@@ -1480,6 +1480,7 @@
     "Axolt_CPQ@1.85.0-1": "04tN1000007uRcbIAE",
     "Axolt_Base@2.430.0-2": "04tN1000007uazFIAQ",
     "Axolt_Finance@1.156.0-1": "04tN1000007ucJVIAY",
-    "Axolt_CPQ@1.86.0-1": "04tN1000007ucg5IAA"
+    "Axolt_CPQ@1.86.0-1": "04tN1000007ucg5IAA",
+    "Axolt_CPQ@1.87.0-1": "04tN1000007udM1IAI"
   }
 }
