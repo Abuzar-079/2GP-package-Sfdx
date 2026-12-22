@@ -91,8 +91,8 @@
     {
       "path": "force-app-Finance",
       "package": "Axolt_Finance",
-      "versionName": "AxoltFinance1.153.0",
-      "versionNumber": "1.153.0.NEXT",
+      "versionName": "AxoltFinance1.154.0",
+      "versionNumber": "1.154.0.NEXT",
       "default": false,
       "ancestorVersion": "HIGHEST",
       "definitionFile": "config/project-scratch-def.json",
@@ -103,15 +103,15 @@
       },
       "dependencies": [
         {
-          "package": "Axolt_Base@2.428.0-1"
+          "package": "Axolt_Base@2.429.0-1"
         }
       ]
     },
     {
       "path": "force-app-Hrms",
       "package": "Axolt_HRMS",
-      "versionName": "ver 1.80.0",
-      "versionNumber": "1.80.0.NEXT",
+      "versionName": "ver 1.81.0",
+      "versionNumber": "1.81.0.NEXT",
       "default": false,
       "ancestorVersion": "HIGHEST",
       "versionDescription": "",
@@ -123,7 +123,7 @@
       },
       "dependencies": [
         {
-          "package": "Axolt_Base@2.423.0-1"
+          "package": "Axolt_Base@2.429.0-1"
         }
       ]
     },
@@ -1474,6 +1474,8 @@
     "Axolt_Base@2.427.0-1": "04tN1000007swcTIAQ",
     "Axolt_CPQ@1.84.0-1": "04tN1000007taQDIAY",
     "Axolt_Base@2.428.0-1": "04tN1000007tc2DIAQ",
-    "Axolt_Finance@1.153.0-1": "04tN1000007u5x3IAA"
+    "Axolt_Finance@1.153.0-1": "04tN1000007u5x3IAA",
+    "Axolt_Base@2.429.0-1": "04tN1000007u9ZFIAY",
+    "Axolt_Finance@1.153.0-1": "04tN1000007uLCDIA2"
   }
 }
